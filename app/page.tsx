@@ -1,5 +1,5 @@
-import { Generator } from './components/Generator';
+import { Game } from './components/Game';
 
 export default function Page() {
-  return <Generator />;
+  return <Game />;
 }
